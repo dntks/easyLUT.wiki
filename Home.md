@@ -3,6 +3,7 @@ Welcome to the easyLUT wiki!
 With easyLUT you can apply several type of LUT filters to your Bitmaps and ImageViews easily.
 
 EasyLUT is available on jCenter:
+
 `compile 'hu.don.easylut:easylut:0.1'`
 
 
