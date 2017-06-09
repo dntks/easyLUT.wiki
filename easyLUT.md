@@ -15,7 +15,7 @@ Sample usage:
     Bitmap bitmap = filter.applySmallFilterToBitmap(originalBitmap);
     
 
-Compatibility tested for the following LUT images:
+Compatibility tested for the following LUT image types:
 *  64x64x64 LUT - 2D image is 512*512 - usual RGB dimensions: Red on X axis, Green on Y axis, Blue on Z axis.
 
 ![lut64](https://raw.githubusercontent.com/dntks/easyLUT/master/app/src/main/res/drawable-nodpi/anotherlut.png)
