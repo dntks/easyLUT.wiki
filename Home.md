@@ -6,10 +6,13 @@ In the https://github.com/dntks/easyLUT/tree/master/app you can check an example
 
 Compatibility tested for the following LUT images:
 *  64x64x64 LUT - 2D image is 512*512 - usual RGB dimensions: Red on X axis, Green on Y axis, Blue on Z axis.
+
 ![lut64](https://raw.githubusercontent.com/dntks/easyLUT/master/app/src/main/res/drawable-nodpi/anotherlut.png)
 *  16x16x16 inverted LUT - 2D image is 64*64 - inverted RGB dimensions: Blue on X axis, Red on Y axis, Green on Z axis.
+
 ![inverted 16x16x16 LUT](https://github.com/dntks/easyLUT/blob/master/app/src/main/res/drawable-nodpi/lut2.png?raw=true)
 *  16x16x16 LUT - 2D image is 256*16 - usual RGB dimensions: Red on X axis, Green on Y axis, Blue on Z axis.
+
 ![One lined 16x16x16 LUT](https://github.com/dntks/easyLUT/blob/master/app/src/main/res/drawable-nodpi/pnglut_small_1.png?raw=true)
 
 The RGB dimensions are now guessed by the library, assuming normal color schemes:
