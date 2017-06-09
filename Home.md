@@ -4,6 +4,11 @@ With easyLUT you can apply several type of LUT filters to your Bitmaps and Image
 
 In the https://github.com/dntks/easyLUT/tree/master/app you can check an example usage of the library.
 
+Sample usage:
+    LUTFilter filter = new LUTFilter(resources, R.drawable.lut2, R.drawable.lut2);
+    Bitmap bitmap = filter.applySmallFilterToBitmap(originalBitmap);
+    
+
 Compatibility tested for the following LUT images:
 *  64x64x64 LUT - 2D image is 512*512 - usual RGB dimensions: Red on X axis, Green on Y axis, Blue on Z axis.
 
