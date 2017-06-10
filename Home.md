@@ -14,14 +14,14 @@ Example usage with LUT resouce id:
                            .withResources(resources)
                            .withLutBitmapId(R.drawable.filter_lut_01)
                            .createFilter();
-    Bitmap filteredBitmap = filter.applyFilterToBitmap(originalBitmap);
+    Bitmap filteredBitmap = filter.apply(originalBitmap);
     
 Example usage with LUT bitmap:
 
     Filter filter = EasyLUT.fromBitmap()
                            .withBitmap(lutBitmap) //lutBitmap is created by you before
                            .createFilter()
-    Bitmap filteredBitmap = filter.applyFilterToBitmap(originalBitmap);
+    Bitmap filteredBitmap = filter.apply(originalBitmap);
 
 When calling with resources it won't load the bitmap into memory until using the bitmap, and the LUT's bitmap won't stay in memory after usage. However it will reload the bitmap every time you use the LUT filter.
 When calling with bitmap, the LUTFilter object will have a reference to the bitmap object, but it won't load the bitmap every time you use it.
