@@ -47,6 +47,7 @@ For inverted color schemes, for example when you want red pixel to become blueis
 
 
 Full usage:
+
     EasyLUT.fromResourceId()
            .withResources(resources)
            .withLutBitmapId(R.drawable.filter_lut_01)
