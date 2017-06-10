@@ -4,15 +4,18 @@ With easyLUT you can apply several type of LUT filters to your Bitmaps and Image
 
 EasyLUT is available on jCenter:
 
-`compile 'hu.don.easylut:easylut:0.1'`
+`compile 'hu.don.easylut:easylut:0.3'`
 
 
 In the https://github.com/dntks/easyLUT/tree/master/app you can check an example usage of the library.
 
 Sample usage:
 
-    LUTFilter filter = new LUTFilter(resources, R.drawable.lut2, R.drawable.lut2);
-    Bitmap bitmap = filter.applySmallFilterToBitmap(originalBitmap);
+    LUTFilter filter = EasyLUT.fromResourceId()
+                            .withResources(resources)
+                            .withLutBitmapId(R.drawable.filter_lut_01)
+                            .createFilter();
+    Bitmap bitmap = filter.applyFilterToBitmap(originalBitmap);
     
 
 Compatibility tested for the following LUT image types:
