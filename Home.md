@@ -10,17 +10,17 @@ In the https://github.com/dntks/easyLUT/tree/master/app you can check an example
 
 Example usage with LUT resouce id:
 
-    LUTFilter filter = EasyLUT.fromResourceId()
-                            .withResources(resources)
-                            .withLutBitmapId(R.drawable.filter_lut_01)
-                            .createFilter();
+    Filter filter = EasyLUT.fromResourceId()
+                           .withResources(resources)
+                           .withLutBitmapId(R.drawable.filter_lut_01)
+                           .createFilter();
     Bitmap filteredBitmap = filter.applyFilterToBitmap(originalBitmap);
     
 Example usage with LUT bitmap:
 
-    LUTFilter filter = EasyLUT.fromBitmap()
-                            .withBitmap(lutBitmap) //lutBitmap is created by you before
-                            .createFilter()
+    Filter filter = EasyLUT.fromBitmap()
+                           .withBitmap(lutBitmap) //lutBitmap is created by you before
+                           .createFilter()
     Bitmap filteredBitmap = filter.applyFilterToBitmap(originalBitmap);
 
 When calling with resources it won't load the bitmap into memory until using the bitmap, and the LUT's bitmap won't stay in memory after usage. However it will reload the bitmap every time you use the LUT filter.
