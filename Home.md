@@ -47,9 +47,9 @@ For inverted color schemes, for example when you want red pixel to become blueis
 
 
 Full usage:
-    EasyLUT.fromResourceId()                                          //can be fromBitmap() as mentioned before  
-           .withResources(resources)                                  //Resources object  
-           .withLutBitmapId(R.drawable.filter_lut_01)                 //resource id of the lut image to use
-           .withColorAxes(CoordinateToColor.Type.RGB_TO_XYZ)          //default is CoordinateToColor.Type.GUESS_AXES with automatic guessing based on strongest colors
-           .withStrategy(BitmapStrategy.Type.APPLY_ON_ORIGINAL_BITMAP)//default is CREATING_NEW_BITMAP instead fo changing the original nonfiltered one
+    EasyLUT.fromResourceId()
+           .withResources(resources)
+           .withLutBitmapId(R.drawable.filter_lut_01)
+           .withColorAxes(CoordinateToColor.Type.RGB_TO_XYZ)          //default is GUESS_AXES                                 
+           .withStrategy(BitmapStrategy.Type.APPLY_ON_ORIGINAL_BITMAP)//default is CREATING_NEW_BITMAP
            .createFilter();
