@@ -6,10 +6,9 @@ EasyLUT is available on jCenter:
 
 `compile 'hu.don.easylut:easylut:0.3'`
 
-
 In the https://github.com/dntks/easyLUT/tree/master/app you can check an example usage of the library.
 
-Sample usage:
+Example usage with LUT resouce id:
 
     LUTFilter filter = EasyLUT.fromResourceId()
                             .withResources(resources)
@@ -17,6 +16,17 @@ Sample usage:
                             .createFilter();
     Bitmap bitmap = filter.applyFilterToBitmap(originalBitmap);
     
+Example usage with LUT bitmap:
+
+    LUTFilter filter = EasyLUT.fromResourceId()
+                            .withResources(resources)
+                            .withLutBitmapId(R.drawable.filter_lut_01)
+                            .createFilter();
+    Bitmap bitmap = filter.applyFilterToBitmap(originalBitmap);
+
+When calling with resources it won't load the bitmap into memory until using the bitmap, and the LUT's bitmap won't stay in memory after usage. However it will reload the bitmap every time you use the LUT filter.
+When calling with bitmap, the LUTFilter object will have a reference to the bitmap object, but it won't load the bitmap every time you use it.
+Compatibility file access usage of LUT bitmap is planned. Any other suggestions are welcome.
 
 Compatibility tested for the following LUT image types:
 *  64x64x64 LUT - 2D image is 512*512 - usual RGB dimensions: Red on X axis, Green on Y axis, Blue on Z axis.
