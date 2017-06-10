@@ -4,7 +4,7 @@ With easyLUT you can apply several type of LUT filters to your Bitmaps and Image
 
 EasyLUT is available on jCenter:
 
-`compile 'hu.don.easylut:easylut:0.3'`
+`compile 'hu.don.easylut:easylut:0.4'`
 
 In the https://github.com/dntks/easyLUT/tree/master/app you can check an example usage of the library.
 
