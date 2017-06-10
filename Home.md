@@ -14,15 +14,14 @@ Example usage with LUT resouce id:
                             .withResources(resources)
                             .withLutBitmapId(R.drawable.filter_lut_01)
                             .createFilter();
-    Bitmap bitmap = filter.applyFilterToBitmap(originalBitmap);
+    Bitmap filteredBitmap = filter.applyFilterToBitmap(originalBitmap);
     
 Example usage with LUT bitmap:
 
-    LUTFilter filter = EasyLUT.fromResourceId()
-                            .withResources(resources)
-                            .withLutBitmapId(R.drawable.filter_lut_01)
-                            .createFilter();
-    Bitmap bitmap = filter.applyFilterToBitmap(originalBitmap);
+    LUTFilter filter = EasyLUT.fromBitmap()
+                            .withBitmap(lutBitmap) //lutBitmap is created by you before
+                            .createFilter()
+    Bitmap filteredBitmap = filter.applyFilterToBitmap(originalBitmap);
 
 When calling with resources it won't load the bitmap into memory until using the bitmap, and the LUT's bitmap won't stay in memory after usage. However it will reload the bitmap every time you use the LUT filter.
 When calling with bitmap, the LUTFilter object will have a reference to the bitmap object, but it won't load the bitmap every time you use it.
@@ -45,3 +44,12 @@ Checking the RGB values in LUT cube's 3 parts on the XYZ axes farthest parts.
 If you come across any other LUT types which is not handled well by the library please create a ticket.
 
 For inverted color schemes, for example when you want red pixel to become blueish ones, I'll update the library with configurable axis scheme.
+
+
+Full usage:
+    EasyLUT.fromResourceId()                                          //can be fromBitmap() as mentioned before  
+           .withResources(resources)                                  //Resources object  
+           .withLutBitmapId(R.drawable.filter_lut_01)                 //resource id of the lut image to use
+           .withColorAxes(CoordinateToColor.Type.RGB_TO_XYZ)          //default is CoordinateToColor.Type.GUESS_AXES with automatic guessing based on strongest colors
+           .withStrategy(BitmapStrategy.Type.APPLY_ON_ORIGINAL_BITMAP)//default is CREATING_NEW_BITMAP instead fo changing the original nonfiltered one
+           .createFilter();
