@@ -24,8 +24,10 @@ Example usage with LUT bitmap:
     Bitmap filteredBitmap = filter.apply(originalBitmap);
 
 When calling with resources it won't load the bitmap into memory until using the bitmap, and the LUT's bitmap won't stay in memory after usage. However it will reload the bitmap every time you use the LUT filter.
+
 When calling with bitmap, the LUTFilter object will have a reference to the bitmap object, but it won't load the bitmap every time you use it.
-Compatibility file access usage of LUT bitmap is planned. Any other suggestions are welcome.
+
+Compatibility with file access usage of LUT bitmap is planned. Any other suggestions are welcome.
 
 Compatibility tested for the following LUT image types:
 *  64x64x64 LUT - 2D image is 512*512 - usual RGB dimensions: Red on X axis, Green on Y axis, Blue on Z axis.
