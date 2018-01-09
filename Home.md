@@ -6,7 +6,7 @@ EasyLUT is available on jCenter:
 
 `compile 'hu.don.easylut:easylut:0.4'`
 
-In the https://github.com/dntks/easyLUT/tree/master/app you can check an example usage of the library.
+In the https://github.com/dntks/easyLUT/tree/master/sample you can check an example usage of the library.
 
 Example usage with LUT resouce id:
 
